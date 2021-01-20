@@ -1,0 +1,57 @@
+```
+{
+   "cubes":[ // Cubes array. All elements are sorting from 0 to 7. 
+	// Every cubes element have screens array, accel array and gyro array
+      {
+         "screens":[
+		 // All elements are sorting from 0 to 3. 
+		 //First screen
+            {
+			// Every screen is have top and left elements which specify concrete module and screen
+			// First element of top and left arrays is module
+			// Second element of top and left arrays is screen
+               "top":[
+                  3,	// above the screen is 3rd module 
+                  0	// above the screen is 0 screen
+               ],
+               "left":[
+                  1, 	// above the screen is 1st module 
+                  0	// above the screen is 0 screen
+               ]
+            },
+		//Second screen
+            {
+               "top":[
+                  1,
+                  2
+               ],
+               "left":[
+                  5,
+                  2
+               ]
+            },
+		//Third screen
+            { 
+               "top":[
+                  5,
+                  1
+               ],
+               "left":[
+                  3,
+                  1
+               ]
+            }
+         ],
+         "accel":[
+            "-0,25",
+            "9,78",
+            "-0,68"
+         ],
+         "gyro":[
+            "0,00",
+            "0,00",
+            "0,00"
+         ]
+]
+}
+```
